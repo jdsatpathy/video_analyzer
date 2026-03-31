@@ -1,0 +1,16 @@
+# Video Analyzer Configuration
+
+# Active model selection
+model_name = "yolov5s.pt"
+
+# Intruder Alarm Settings
+# Only these classes will trigger the audible alarm.
+# Common: ["dog", "bird", "cat", "bear"]
+intruder_list = ["dog", "bird", "cat", "person"]
+# Video Quality: low (480p), medium (720p), high (1080p)
+video_quality = "low"
+
+# Telegram Notification Settings (Optional)
+# Get a token from @BotFather and your ID from @userinfobot
+telegram_token = "8718887045:AAGCdshH1rcVO93bmLtO2GlUkeb9G8SzaHw"
+telegram_chat_id = "8587454654"

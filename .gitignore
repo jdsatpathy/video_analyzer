@@ -1,0 +1,8 @@
+screenshots/
+recordings/
+snapshots/
+.env
+venv/
+__pycache__/
+*.pt
+.DS_Store
